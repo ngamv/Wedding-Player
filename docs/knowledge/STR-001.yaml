@@ -1,0 +1,31 @@
+id: STR-001
+version: 1.0.0
+title: Positionnement commercial
+domain: wedding
+type: Knowledge
+status: draft
+objective: Définir un positionnement différenciant
+inputs:
+  - Offres existantes
+  - Clientèle cible
+  - Zone géographique
+  - Capacités opérationnelles
+  - Données concurrentielles
+procedure:
+  - Identifier les segments de clientèle
+  - Analyser les besoins des futurs mariés
+  - Identifier les avantages concurrentiels
+  - Définir la proposition de valeur
+  - Construire le discours commercial
+  - Soumettre le résultat à validation
+deliverables:
+  - Proposition de valeur
+  - Positionnement commercial
+  - Argumentaire différenciant
+validation:
+  - Cohérence avec les ressources disponibles
+  - Différenciation vérifiable
+  - Validation humaine obligatoire
+confidentiality: internal
+human_validated: false
+sources: []
